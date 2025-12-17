@@ -1,0 +1,59 @@
+/* GLOBAL STYLES */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+/* NAVIGATION */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background: #fff;
+    border-bottom: 2px solid #eee;
+}
+.navbar .logo {
+    width: 150px;
+}
+.navbar nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f2f2f2;
+}
+.hero h1 {
+    font-size: 2.8rem;
+    color: #0066cc;
+}
+.hero p {
+    font-size: 1.3rem;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 40px;
+}
+h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid #ddd;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #f7f7f7;
+    font-size: 0.9rem;
+}
